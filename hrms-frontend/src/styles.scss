@@ -1,0 +1,70 @@
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+/* Global animations */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+:root {
+  --primary: #2563EB;
+  --primary-light: #EFF6FF;
+  --primary-dark: #1D4ED8;
+  --bg: #F5F7FA;
+  --card-bg: #FFFFFF;
+  --sidebar-bg: #FFFFFF;
+  --navbar-bg: #FFFFFF;
+  --text-primary: #1A1F36;
+  --text-secondary: #6B7280;
+  --text-muted: #9CA3AF;
+  --border: #E8ECF0;
+  --sidebar-width: 240px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+
+/* Angular Material Overrides */
+.mat-mdc-form-field { font-family: inherit !important; }
+.mat-mdc-table { font-family: inherit !important; background: transparent !important; }
+.mat-mdc-row:hover { background: #f8fafc !important; }
+.mat-mdc-header-cell {
+  font-family: inherit !important;
+  font-weight: 600 !important;
+  font-size: 12px !important;
+  color: #6b7280 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: #f8fafc !important;
+}
+.mat-mdc-cell {
+  font-family: inherit !important;
+  font-size: 14px !important;
+  padding: 14px 16px !important;
+  color: #1a1f36 !important;
+  border-bottom: 1px solid #f0f2f5 !important;
+}
+.mat-mdc-paginator { background: transparent !important; font-family: inherit !important; }
+.mat-mdc-tab-group { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+.mat-mdc-snack-bar-container { border-radius: 12px !important; font-family: inherit !important; }
+
+@media (max-width: 768px) {
+  .main-content { margin-left: 0 !important; }
+}
